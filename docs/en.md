@@ -170,6 +170,6 @@ across restarts.
 The e-mail and password are stored by Gladys as a secret (never sent back to
 the browser). The integration sends the e-mail and an MD5 hash of the
 password to the PetKit server of the chosen region to open a session, like the
-app does; it keeps the session in its `/data` folder. PetKit, Fresh Element,
-YumShare, Pura, Purobot and Eversweet are trademarks of their owner; this
-integration is not affiliated with PetKit.
+app does; it keeps the session in its `/data` folder.
+
+PetKit, its logo, Fresh Element, YumShare, Pura, Purobot and Eversweet are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by PetKit.

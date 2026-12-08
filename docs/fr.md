@@ -187,5 +187,5 @@ L'e-mail et le mot de passe sont stockés par Gladys comme secret (jamais
 renvoyés au navigateur). L'intégration envoie l'e-mail et une empreinte MD5 du
 mot de passe au serveur PetKit de la région choisie pour ouvrir une session,
 comme le fait l'application ; elle garde la session dans son dossier `/data`.
-PetKit, Fresh Element, YumShare, Pura, Purobot et Eversweet sont des marques
-de leur propriétaire ; cette intégration est sans lien avec PetKit.
+
+PetKit, son logo, Fresh Element, YumShare, Pura, Purobot et Eversweet sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec PetKit ni approuvée par PetKit.

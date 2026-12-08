@@ -89,6 +89,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (PETKIT_Logo.png) from the header of https://www.petkit.com (curl answers 403, page read through WebFetch; the logo file is a public asset); no brand rules or press kit; footer only says © 2026 PETKIT (no legal entity), so the notice says 'their respective owner'; no THIRD_PARTY_NOTICES.md in this repo; cover card moved to the northeast corner.
 - **Not a duplicate** (checked 2026-10-16): the Gladys core master
   (165e0d94, after 5.2.1) has no PetKit service (`git grep -i
 "petkit|petkt|eversweet|purobot|pura max"` empty; `server/services/*`:
